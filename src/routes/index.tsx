@@ -36,6 +36,18 @@ const links = [
       </svg>
     ),
   },
+  {
+    name: "تيك توك",
+    handle: "@doorichet",
+    href: "https://www.tiktok.com/@doorichet?_r=1&_t=ZS-9CCV9ZwcsxK",
+    color: "text-sage",
+    icon: (
+      <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">
+        <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
+        <path d="M14 3c.4 2.6 2.2 4.4 5 4.6" />
+      </svg>
+    ),
+  },
 ];
 
 function Stitches({ className }: { className?: string }) {
