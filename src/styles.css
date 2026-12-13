@@ -40,6 +40,12 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
+  --color-rose: var(--rose);
+  --color-sand: var(--sand);
+  --color-sage: var(--sage);
+  --color-sky: var(--sky);
+  --font-sans: "Tajawal", system-ui, sans-serif;
+  --font-brand: "Patrick Hand", cursive;
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
@@ -73,9 +79,13 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 1.25rem;
+  --background: oklch(0.985 0.008 60);
+  --foreground: oklch(0.42 0.04 20);
+  --rose: oklch(0.7 0.06 5);
+  --sand: oklch(0.65 0.05 70);
+  --sage: oklch(0.68 0.05 150);
+  --sky: oklch(0.62 0.08 255);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
@@ -154,3 +164,8 @@
     color: var(--color-foreground);
   }
 }
+
+@keyframes thread-draw { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+@utility thread { stroke-dasharray: 1200; animation: thread-draw 4s ease-out forwards; }
+@keyframes floaty { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-8px) rotate(6deg); } }
+@utility floaty { animation: floaty 6s ease-in-out infinite; }
