@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Single links page lives in src/routes/index.tsx; colors are rose/sand/sage/sky tokens in styles.css — keeps brand palette in one place.
+
+- Logo is a real file in src/assets imported by Vite (not a CDN pointer) so it works when deployed outside Lovable (Vercel).

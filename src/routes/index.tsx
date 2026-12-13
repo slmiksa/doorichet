@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import logo from "@/assets/doorichet-logo.jpeg.asset.json";
+import logoUrl from "@/assets/doorichet-logo.jpeg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -92,7 +92,7 @@ function Index() {
 
       <div className="relative mx-auto flex min-h-screen max-w-md flex-col items-center justify-center px-6 py-16">
         <img
-          src={logo.url}
+          src={logoUrl}
           alt="شعار Doorichet"
           width={224}
           height={224}
